@@ -1,6 +1,5 @@
 import os
-import discord, random, utils
-from discord import app_commands
+import discord
 from discord.ext import commands
 from dotenv import load_dotenv
 
@@ -17,9 +16,9 @@ async def on_ready():
 
 
 async def setup_hook():
-    
     await bot.load_extension("cogs.simple_cogs")
     await bot.tree.sync()
+
 
 bot.setup_hook = setup_hook
 bot.run(TOKEN)
