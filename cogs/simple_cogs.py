@@ -46,7 +46,6 @@ class SimpleCog(commands.Cog):
                 await inter.response.send_message(f"I tried to color you, but i couldn't (usually because you're a moderator). if you ever lose moderator status, you'll be {utils.color_hex(red, green, blue)} :(", ephemeral=True)
                 return
             
-            
         await inter.response.send_message(f"You are now {utils.color_hex(red, green, blue)}", ephemeral=True)
 
 
